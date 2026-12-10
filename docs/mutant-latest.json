@@ -2,32 +2,32 @@
   "schemaVersion": 1,
   "fundCode": "955248",
   "fundName": "ミュータント",
-  "reportMonth": "202611",
-  "asOfDate": "2026-10-30",
-  "sourcePdfUrl": "https://www.amova-am.com/files/fund/reports/955248/monthly/202611.pdf",
-  "updatedAt": "2026-11-10T08:22:13+00:00",
+  "reportMonth": "202612",
+  "asOfDate": "2026-11-30",
+  "sourcePdfUrl": "https://www.amova-am.com/files/fund/reports/955248/monthly/202612.pdf",
+  "updatedAt": "2026-12-10T15:19:47+00:00",
   "holdings": [
     {
       "rank": 1,
       "code": "8306",
       "name": "三菱ＵＦＪフィナンシャル・グループ",
-      "ratio": 5.96,
+      "ratio": 5.81,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 2,
-      "code": "6098",
-      "name": "リクルートホールディングス",
-      "ratio": 5.84,
+      "code": "8316",
+      "name": "三井住友フィナンシャルグループ",
+      "ratio": 5.57,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 3,
-      "code": "8316",
-      "name": "三井住友フィナンシャルグループ",
-      "ratio": 5.62,
+      "code": "6098",
+      "name": "リクルートホールディングス",
+      "ratio": 5.41,
       "isIpo": false,
       "ipoListedDate": null
     },
@@ -35,55 +35,55 @@
       "rank": 4,
       "code": "8725",
       "name": "ＭＳ＆ＡＤインシュアランスグループホール",
-      "ratio": 4.5,
+      "ratio": 4.81,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 5,
-      "code": "6861",
-      "name": "キーエンス",
-      "ratio": 4.14,
+      "code": "9766",
+      "name": "コナミグループ",
+      "ratio": 4.43,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 6,
-      "code": "6857",
-      "name": "アドバンテスト",
-      "ratio": 4.04,
+      "code": "6861",
+      "name": "キーエンス",
+      "ratio": 4.32,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 7,
-      "code": "9766",
-      "name": "コナミグループ",
-      "ratio": 3.84,
+      "code": "7747",
+      "name": "朝日インテック",
+      "ratio": 4.3,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 8,
-      "code": "9434",
-      "name": "ソフトバンク",
-      "ratio": 3.81,
+      "code": "4684",
+      "name": "オービック",
+      "ratio": 4.2,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 9,
-      "code": "4684",
-      "name": "オービック",
-      "ratio": 3.67,
+      "code": "4307",
+      "name": "野村総合研究所",
+      "ratio": 4.12,
       "isIpo": false,
       "ipoListedDate": null
     },
     {
       "rank": 10,
-      "code": "8001",
-      "name": "伊藤忠商事",
-      "ratio": 3.49,
+      "code": "6758",
+      "name": "ソニーグループ",
+      "ratio": 3.71,
       "isIpo": false,
       "ipoListedDate": null
     }
@@ -92,9 +92,21 @@
     "ipoAlerts": [],
     "dropped": [
       {
+        "previousRank": 6,
+        "code": "6857",
+        "name": "アドバンテスト",
+        "wasIpo": false
+      },
+      {
+        "previousRank": 8,
+        "code": "9434",
+        "name": "ソフトバンク",
+        "wasIpo": false
+      },
+      {
         "previousRank": 10,
-        "code": "7747",
-        "name": "朝日インテック",
+        "code": "8001",
+        "name": "伊藤忠商事",
         "wasIpo": false
       }
     ]
