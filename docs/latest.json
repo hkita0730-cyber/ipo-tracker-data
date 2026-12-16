@@ -40,17 +40,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kshc-att/12SmartNews-1s.pdf",
     "ipoMetadataCheckedAt": "2026-12-15",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 993.0,
+    "currentPrice": 988.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 1103.0,
-    "volume": 928000,
+    "volume": 1002700,
     "week52High": 1295.0,
     "week52Low": 983.0,
     "allTimeHigh": 1295.0,
     "allTimeLow": 983.0,
-    "priceVsPublicPct": -29.07,
-    "priceVsInitialPct": -23.32,
+    "priceVsPublicPct": -29.43,
+    "priceVsInitialPct": -23.71,
     "price30d": null,
     "price30dDate": null,
     "price90d": null,
@@ -75,12 +75,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 993.0,
+        "close": 988.0,
         "open": 1050.0,
         "high": 1060.0,
         "low": 983.0,
-        "volume": 928000,
-        "price": 993.0
+        "volume": 1002700,
+        "price": 988.0
       }
     ],
     "financials": [],
@@ -88,7 +88,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -125,17 +125,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kmcu-att/12Beyont-1s.pdf",
     "ipoMetadataCheckedAt": "2026-12-11",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 2592.0,
+    "currentPrice": 2575.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 2926.0,
-    "volume": 5164700,
+    "volume": 5685100,
     "week52High": 3060.0,
     "week52Low": 2057.0,
     "allTimeHigh": 3060.0,
     "allTimeLow": 2057.0,
-    "priceVsPublicPct": 26.44,
-    "priceVsInitialPct": 26.01,
+    "priceVsPublicPct": 25.61,
+    "priceVsInitialPct": 25.18,
     "price30d": null,
     "price30dDate": null,
     "price90d": null,
@@ -178,12 +178,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 2592.0,
+        "close": 2575.0,
         "open": 2952.0,
         "high": 3030.0,
         "low": 2426.0,
-        "volume": 5164700,
-        "price": 2592.0
+        "volume": 5685100,
+        "price": 2575.0
       }
     ],
     "financials": [],
@@ -191,7 +191,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -235,17 +235,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kfqd-att/12NOTA-1s.pdf",
     "ipoMetadataCheckedAt": "2026-12-10",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 989.0,
+    "currentPrice": 984.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 1063.0,
-    "volume": 1122800,
+    "volume": 1327500,
     "week52High": 1250.0,
-    "week52Low": 983.0,
+    "week52Low": 974.0,
     "allTimeHigh": 1250.0,
-    "allTimeLow": 983.0,
-    "priceVsPublicPct": -30.84,
-    "priceVsInitialPct": -17.99,
+    "allTimeLow": 974.0,
+    "priceVsPublicPct": -31.19,
+    "priceVsInitialPct": -18.41,
     "price30d": null,
     "price30dDate": null,
     "price90d": null,
@@ -297,12 +297,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 989.0,
+        "close": 984.0,
         "open": 1051.0,
         "high": 1070.0,
-        "low": 983.0,
-        "volume": 1122800,
-        "price": 989.0
+        "low": 974.0,
+        "volume": 1327500,
+        "price": 984.0
       }
     ],
     "financials": [],
@@ -310,7 +310,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -351,7 +351,7 @@
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 265.0,
-    "volume": 1430500,
+    "volume": 1521500,
     "week52High": 310.0,
     "week52Low": 210.0,
     "allTimeHigh": 310.0,
@@ -440,7 +440,7 @@
         "open": 250.0,
         "high": 257.0,
         "low": 240.0,
-        "volume": 1430500,
+        "volume": 1521500,
         "price": 251.0
       }
     ],
@@ -449,7 +449,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -633,7 +633,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -678,17 +678,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002gx40-att/11TOKIUM-1s.pdf",
     "ipoMetadataCheckedAt": "2026-11-25",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 933.0,
+    "currentPrice": 928.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 949.0,
-    "volume": 67200,
+    "volume": 76600,
     "week52High": 1491.0,
     "week52Low": 920.0,
     "allTimeHigh": 1491.0,
     "allTimeLow": 920.0,
-    "priceVsPublicPct": -42.41,
-    "priceVsInitialPct": -37.38,
+    "priceVsPublicPct": -42.72,
+    "priceVsInitialPct": -37.72,
     "price30d": null,
     "price30dDate": null,
     "price90d": null,
@@ -812,12 +812,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 933.0,
+        "close": 928.0,
         "open": 950.0,
         "high": 950.0,
         "low": 920.0,
-        "volume": 67200,
-        "price": 933.0
+        "volume": 76600,
+        "price": 928.0
       }
     ],
     "financials": [],
@@ -825,7 +825,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -862,17 +862,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002hi8x-att/11HiJoJoPartners-1s.pdf",
     "ipoMetadataCheckedAt": "2026-11-20",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 770.0,
+    "currentPrice": 728.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 799.0,
-    "volume": 7178300,
+    "volume": 7971300,
     "week52High": 799.0,
     "week52Low": 326.0,
     "allTimeHigh": 799.0,
     "allTimeLow": 326.0,
-    "priceVsPublicPct": 37.5,
-    "priceVsInitialPct": 48.94,
+    "priceVsPublicPct": 30.0,
+    "priceVsInitialPct": 40.81,
     "price30d": null,
     "price30dDate": null,
     "price90d": null,
@@ -1014,12 +1014,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 770.0,
+        "close": 728.0,
         "open": 771.0,
         "high": 796.0,
         "low": 715.0,
-        "volume": 7178300,
-        "price": 770.0
+        "volume": 7971300,
+        "price": 728.0
       }
     ],
     "financials": [],
@@ -1027,7 +1027,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1336,7 +1336,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1382,17 +1382,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt0000026egf-att/11estie-1s.pdf",
     "ipoMetadataCheckedAt": "2026-11-06",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 627.0,
+    "currentPrice": 623.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 643.0,
-    "volume": 42400,
+    "volume": 44100,
     "week52High": 1075.0,
     "week52Low": 583.0,
     "allTimeHigh": 1075.0,
     "allTimeLow": 583.0,
-    "priceVsPublicPct": -43.0,
-    "priceVsInitialPct": -38.23,
+    "priceVsPublicPct": -43.36,
+    "priceVsInitialPct": -38.62,
     "price30d": 611.0,
     "price30dDate": "2026-12-07",
     "price90d": null,
@@ -1651,12 +1651,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 627.0,
+        "close": 623.0,
         "open": 640.0,
         "high": 640.0,
         "low": 611.0,
-        "volume": 42400,
-        "price": 627.0
+        "volume": 44100,
+        "price": 623.0
       }
     ],
     "financials": [],
@@ -1664,7 +1664,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1707,17 +1707,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt00000269d4-att/11AllganizeHoldings-1s.pdf",
     "ipoMetadataCheckedAt": "2026-11-04",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 1005.0,
+    "currentPrice": 1006.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 1042.0,
-    "volume": 108500,
+    "volume": 130100,
     "week52High": 1455.0,
     "week52Low": 900.0,
     "allTimeHigh": 1455.0,
     "allTimeLow": 900.0,
-    "priceVsPublicPct": -20.24,
-    "priceVsInitialPct": -25.61,
+    "priceVsPublicPct": -20.16,
+    "priceVsInitialPct": -25.54,
     "price30d": 1045.0,
     "price30dDate": "2026-12-04",
     "price90d": null,
@@ -1994,12 +1994,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 1005.0,
+        "close": 1006.0,
         "open": 1019.0,
         "high": 1026.0,
         "low": 968.0,
-        "volume": 108500,
-        "price": 1005.0
+        "volume": 130100,
+        "price": 1006.0
       }
     ],
     "financials": [],
@@ -2007,7 +2007,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -2052,17 +2052,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt00000261n8-att/11MabGenesis-1s.pdf",
     "ipoMetadataCheckedAt": "2026-11-02",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 437.0,
+    "currentPrice": 434.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 456.0,
-    "volume": 160400,
+    "volume": 175500,
     "week52High": 841.0,
     "week52Low": 411.0,
     "allTimeHigh": 841.0,
     "allTimeLow": 411.0,
-    "priceVsPublicPct": -47.35,
-    "priceVsInitialPct": -42.73,
+    "priceVsPublicPct": -47.71,
+    "priceVsInitialPct": -43.12,
     "price30d": 516.0,
     "price30dDate": "2026-12-02",
     "price90d": null,
@@ -2348,12 +2348,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 437.0,
+        "close": 434.0,
         "open": 430.0,
         "high": 440.0,
         "low": 411.0,
-        "volume": 160400,
-        "price": 437.0
+        "volume": 175500,
+        "price": 434.0
       }
     ],
     "financials": [],
@@ -2361,7 +2361,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -2405,17 +2405,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002621i-att/10toggleholdings-1s.pdf",
     "ipoMetadataCheckedAt": "2026-10-30",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 3530.0,
+    "currentPrice": 3510.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 3655.0,
-    "volume": 37100,
+    "volume": 43300,
     "week52High": 4310.0,
     "week52Low": 3310.0,
     "allTimeHigh": 4310.0,
     "allTimeLow": 3310.0,
-    "priceVsPublicPct": -12.62,
-    "priceVsInitialPct": -6.12,
+    "priceVsPublicPct": -13.12,
+    "priceVsInitialPct": -6.65,
     "price30d": 3995.0,
     "price30dDate": "2026-11-30",
     "price90d": null,
@@ -2710,12 +2710,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 3530.0,
+        "close": 3510.0,
         "open": 3600.0,
         "high": 3600.0,
         "low": 3405.0,
-        "volume": 37100,
-        "price": 3530.0
+        "volume": 43300,
+        "price": 3510.0
       }
     ],
     "financials": [],
@@ -2723,7 +2723,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -3177,7 +3177,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -4414,7 +4414,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -4940,7 +4940,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -6177,7 +6177,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -6721,7 +6721,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -6764,17 +6764,17 @@
     "filingUrl": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000001uq4s-att/09LAYERED-1s.pdf",
     "ipoMetadataCheckedAt": "2026-09-25",
     "ipoMetadataStatus": "complete",
-    "currentPrice": 1132.0,
+    "currentPrice": 1135.0,
     "priceAsOfDate": "2026-12-16",
     "currentPriceUpdatedAt": "2026-12-16",
     "prevClose": 1127.0,
-    "volume": 25900,
+    "volume": 35900,
     "week52High": 3835.0,
     "week52Low": 970.0,
     "allTimeHigh": 3835.0,
     "allTimeLow": 970.0,
-    "priceVsPublicPct": -19.14,
-    "priceVsInitialPct": -49.24,
+    "priceVsPublicPct": -18.93,
+    "priceVsInitialPct": -49.1,
     "price30d": 2073.0,
     "price30dDate": "2026-10-26",
     "price90d": null,
@@ -7285,12 +7285,12 @@
       },
       {
         "date": "2026-12-16",
-        "close": 1132.0,
+        "close": 1135.0,
         "open": 1096.0,
         "high": 1149.0,
         "low": 1080.0,
-        "volume": 25900,
-        "price": 1132.0
+        "volume": 35900,
+        "price": 1135.0
       }
     ],
     "financials": [],
@@ -7298,7 +7298,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -7893,7 +7893,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -8482,7 +8482,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -9077,7 +9077,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -9675,7 +9675,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -10282,7 +10282,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -10897,7 +10897,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -11540,7 +11540,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -12425,7 +12425,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -13338,7 +13338,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -14257,7 +14257,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -15221,7 +15221,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -16206,7 +16206,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -25048,7 +25048,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -26141,7 +26141,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -27279,7 +27279,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -28462,7 +28462,7 @@
     "marketCap": 208880000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -29735,7 +29735,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -31235,7 +31235,7 @@
     "marketCap": 7006000000.0,
     "currentPER": 23.28,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -32744,7 +32744,7 @@
     "marketCap": 6549000000.0,
     "currentPER": 13.2,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -34268,7 +34268,7 @@
     "marketCap": 13650000000.0,
     "currentPER": 69.64,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -35792,7 +35792,7 @@
     "marketCap": 7555000000.0,
     "currentPER": 28.84,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -37410,7 +37410,7 @@
     "marketCap": 1815000000.0,
     "currentPER": 8.52,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -39035,7 +39035,7 @@
     "marketCap": 6874000000.0,
     "currentPER": 10.76,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -40661,7 +40661,7 @@
     "marketCap": 4975000000.0,
     "currentPER": 8.22,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -42305,7 +42305,7 @@
     "marketCap": 5415000000.0,
     "currentPER": 7.86,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -51147,7 +51147,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -52762,7 +52762,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -54377,7 +54377,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -55992,7 +55992,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -64834,7 +64834,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -66520,7 +66520,7 @@
     "marketCap": 31335000000.0,
     "currentPER": 35.77,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -68226,7 +68226,7 @@
     "marketCap": 6726000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -69930,7 +69930,7 @@
     "marketCap": 2981000000.0,
     "currentPER": 212.93,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -71781,7 +71781,7 @@
     "marketCap": 14226000000.0,
     "currentPER": 13.37,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -73665,7 +73665,7 @@
     "marketCap": 21267000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -75616,7 +75616,7 @@
     "marketCap": 10071000000.0,
     "currentPER": 7.69,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -77846,7 +77846,7 @@
     "marketCap": 6195000000.0,
     "currentPER": 30.82,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -80093,7 +80093,7 @@
     "marketCap": 5719000000.0,
     "currentPER": 32.31,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -82340,7 +82340,7 @@
     "marketCap": 7555000000.0,
     "currentPER": 184.27,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -84588,7 +84588,7 @@
     "marketCap": 3782000000.0,
     "currentPER": 9.18,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -86864,7 +86864,7 @@
     "marketCap": 2652000000.0,
     "currentPER": 6.12,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -89136,7 +89136,7 @@
     "marketCap": 262138000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -91402,7 +91402,7 @@
     "marketCap": 2942000000.0,
     "currentPER": 37.72,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -93668,7 +93668,7 @@
     "marketCap": 3434000000.0,
     "currentPER": 11.19,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -95968,7 +95968,7 @@
     "marketCap": 6975000000.0,
     "currentPER": 31.28,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -100108,7 +100108,7 @@
     "marketCap": 1293998000000.0,
     "currentPER": 11.41,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -102401,7 +102401,7 @@
     "marketCap": 71818000000.0,
     "currentPER": 36.55,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -109194,7 +109194,7 @@
     "marketCap": 18495000000.0,
     "currentPER": 402.07,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -111511,7 +111511,7 @@
     "marketCap": 1544000000.0,
     "currentPER": 1544.0,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -113892,7 +113892,7 @@
     "marketCap": 6209000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -116303,7 +116303,7 @@
     "marketCap": 3663000000.0,
     "currentPER": 36.63,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -125145,7 +125145,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -131845,7 +131845,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -134274,7 +134274,7 @@
     "marketCap": 149566000000.0,
     "currentPER": 171.91,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -136749,7 +136749,7 @@
     "marketCap": 84801000000.0,
     "currentPER": 63.43,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -139313,7 +139313,7 @@
     "marketCap": 2269000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -141886,7 +141886,7 @@
     "marketCap": 7208000000.0,
     "currentPER": 7.15,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -144560,7 +144560,7 @@
     "marketCap": 15059000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -147221,7 +147221,7 @@
     "marketCap": 15403000000.0,
     "currentPER": 14.22,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -149901,7 +149901,7 @@
     "marketCap": 16184000000.0,
     "currentPER": 47.74,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -152601,7 +152601,7 @@
     "marketCap": 418684000000.0,
     "currentPER": 16.78,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -155291,7 +155291,7 @@
     "marketCap": 10062000000.0,
     "currentPER": 10.28,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -158017,7 +158017,7 @@
     "marketCap": 14937000000.0,
     "currentPER": 72.86,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -160761,7 +160761,7 @@
     "marketCap": 26677000000.0,
     "currentPER": 61.19,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -163514,7 +163514,7 @@
     "marketCap": 18301000000.0,
     "currentPER": 23.11,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -172356,7 +172356,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -181198,7 +181198,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -190040,7 +190040,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -192820,7 +192820,7 @@
     "marketCap": 951912000000.0,
     "currentPER": 17.15,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -195624,7 +195624,7 @@
     "marketCap": 8816000000.0,
     "currentPER": 12.24,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -198469,7 +198469,7 @@
     "marketCap": 6010000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -201282,7 +201282,7 @@
     "marketCap": 50164000000.0,
     "currentPER": 13.78,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -204358,7 +204358,7 @@
     "marketCap": 38657000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -207561,7 +207561,7 @@
     "marketCap": 1394000000.0,
     "currentPER": 14.83,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -210798,7 +210798,7 @@
     "marketCap": 4730000000.0,
     "currentPER": 22.63,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -214119,7 +214119,7 @@
     "marketCap": 14820000000.0,
     "currentPER": 18.64,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -217482,7 +217482,7 @@
     "marketCap": 3956000000.0,
     "currentPER": 16.41,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -220845,7 +220845,7 @@
     "marketCap": 19469000000.0,
     "currentPER": 6.92,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -224220,7 +224220,7 @@
     "marketCap": 8953000000.0,
     "currentPER": 39.27,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -227604,7 +227604,7 @@
     "marketCap": 48240000000.0,
     "currentPER": 12.39,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -231003,7 +231003,7 @@
     "marketCap": 24737000000.0,
     "currentPER": 16.87,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -234443,7 +234443,7 @@
     "marketCap": 13174000000.0,
     "currentPER": 16.03,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -237898,7 +237898,7 @@
     "marketCap": 7350000000.0,
     "currentPER": 10.12,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -241676,7 +241676,7 @@
     "marketCap": 6371000000.0,
     "currentPER": 18.57,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -245472,7 +245472,7 @@
     "marketCap": 31006000000.0,
     "currentPER": 16.57,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -249361,7 +249361,7 @@
     "marketCap": 5807000000.0,
     "currentPER": 10.98,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -253322,7 +253322,7 @@
     "marketCap": 2482000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -257303,7 +257303,7 @@
     "marketCap": 27386000000.0,
     "currentPER": 49.79,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -261271,7 +261271,7 @@
     "marketCap": 7322000000.0,
     "currentPER": 6.2,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -265241,7 +265241,7 @@
     "marketCap": 5489000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -269201,7 +269201,7 @@
     "marketCap": 19032000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -273190,7 +273190,7 @@
     "marketCap": 3134000000.0,
     "currentPER": 68.13,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -277160,7 +277160,7 @@
     "marketCap": 3913000000.0,
     "currentPER": 177.86,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -281156,7 +281156,7 @@
     "marketCap": 11710000000.0,
     "currentPER": 13.32,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -285153,7 +285153,7 @@
     "marketCap": 4161635000000.0,
     "currentPER": 39.77,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -289150,7 +289150,7 @@
     "marketCap": 3870000000.0,
     "currentPER": 8.88,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -293184,7 +293184,7 @@
     "marketCap": 2283000000.0,
     "currentPER": 8.99,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -297343,7 +297343,7 @@
     "marketCap": 29019000000.0,
     "currentPER": 18.95,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -301512,7 +301512,7 @@
     "marketCap": 4034000000.0,
     "currentPER": 10.9,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -305715,7 +305715,7 @@
     "marketCap": 1344000000.0,
     "currentPER": 103.38,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -310021,7 +310021,7 @@
     "marketCap": 160731000000.0,
     "currentPER": 148.69,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -314496,7 +314496,7 @@
     "marketCap": 1539000000.0,
     "currentPER": 30.18,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -318980,7 +318980,7 @@
     "marketCap": 2125000000.0,
     "currentPER": 44.27,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -323464,7 +323464,7 @@
     "marketCap": 1237000000.0,
     "currentPER": 17.18,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -327954,7 +327954,7 @@
     "marketCap": 1410000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -332485,7 +332485,7 @@
     "marketCap": 20223000000.0,
     "currentPER": 16.44,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -337016,7 +337016,7 @@
     "marketCap": 14863000000.0,
     "currentPER": 7.44,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -341622,7 +341622,7 @@
     "marketCap": 28950000000.0,
     "currentPER": 20.37,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -346160,7 +346160,7 @@
     "marketCap": 42415000000.0,
     "currentPER": 17.23,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -350695,7 +350695,7 @@
     "marketCap": 168411000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -355271,7 +355271,7 @@
     "marketCap": 52448566000000.0,
     "currentPER": 94.59,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -359818,7 +359818,7 @@
     "marketCap": 3570000000.0,
     "currentPER": 5.94,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -364365,7 +364365,7 @@
     "marketCap": 46695000000.0,
     "currentPER": 13.26,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -368930,7 +368930,7 @@
     "marketCap": 2587000000.0,
     "currentPER": 26.4,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -373510,7 +373510,7 @@
     "marketCap": 25980000000.0,
     "currentPER": 70.41,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -379384,7 +379384,7 @@
     "marketCap": 5741000000.0,
     "currentPER": 11.26,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -384032,7 +384032,7 @@
     "marketCap": 3874000000.0,
     "currentPER": 1937.0,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -388668,7 +388668,7 @@
     "marketCap": 7915000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -393367,7 +393367,7 @@
     "marketCap": 78186000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -398022,7 +398022,7 @@
     "marketCap": 60185000000.0,
     "currentPER": 24.03,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -402686,7 +402686,7 @@
     "marketCap": 15174000000.0,
     "currentPER": 210.75,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -407424,7 +407424,7 @@
     "marketCap": 15801000000.0,
     "currentPER": 25.28,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -412296,7 +412296,7 @@
     "marketCap": 3683000000.0,
     "currentPER": 32.03,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -417204,7 +417204,7 @@
     "marketCap": 2516000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -422113,7 +422113,7 @@
     "marketCap": 614791000000.0,
     "currentPER": 1868.67,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -427021,7 +427021,7 @@
     "marketCap": 566352000000.0,
     "currentPER": 9.6,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -431945,7 +431945,7 @@
     "marketCap": 3534000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -436899,7 +436899,7 @@
     "marketCap": 69503000000.0,
     "currentPER": 49.68,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -441858,7 +441858,7 @@
     "marketCap": 24302000000.0,
     "currentPER": 28.83,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -443053,7 +443053,7 @@
     "marketCap": 181000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -448096,7 +448096,7 @@
     "marketCap": 24390000000.0,
     "currentPER": 9.4,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -456938,7 +456938,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -465780,7 +465780,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -474622,7 +474622,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -483464,7 +483464,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -488533,7 +488533,7 @@
     "marketCap": 45919000000.0,
     "currentPER": 17.3,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -493603,7 +493603,7 @@
     "marketCap": 2325000000.0,
     "currentPER": 110.71,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -498692,7 +498692,7 @@
     "marketCap": 2882000000.0,
     "currentPER": 41.17,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -503762,7 +503762,7 @@
     "marketCap": 5781000000.0,
     "currentPER": 36.36,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -508832,7 +508832,7 @@
     "marketCap": 3757000000.0,
     "currentPER": 24.24,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -513920,7 +513920,7 @@
     "marketCap": 3168000000.0,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance + J-Quants",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -519071,7 +519071,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -524349,7 +524349,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -529643,7 +529643,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -534947,7 +534947,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -540254,7 +540254,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -545586,7 +545586,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -550945,7 +550945,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -556411,7 +556411,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -565253,7 +565253,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -570735,7 +570735,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -570801,7 +570801,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -576329,7 +576329,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -581865,7 +581865,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -587401,7 +587401,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -592931,7 +592931,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -598478,7 +598478,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -604026,7 +604026,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -609598,7 +609598,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -615197,7 +615197,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -620832,7 +620832,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -626515,7 +626515,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -632384,7 +632384,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -632458,7 +632458,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -638384,7 +638384,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -644337,7 +644337,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -650325,7 +650325,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -656323,7 +656323,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -662339,7 +662339,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -671181,7 +671181,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -677221,7 +677221,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -683263,7 +683263,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -689306,7 +689306,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -695349,7 +695349,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -701401,7 +701401,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -707461,7 +707461,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -713519,7 +713519,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -719586,7 +719586,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -725653,7 +725653,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -731722,7 +731722,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -737792,7 +737792,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -743853,7 +743853,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -749931,7 +749931,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -756019,7 +756019,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -764878,7 +764878,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -770975,7 +770975,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -776604,7 +776604,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -782835,7 +782835,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -789049,7 +789049,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -795307,7 +795307,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -801646,7 +801646,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -807986,7 +807986,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -814560,7 +814560,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -821160,7 +821160,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -827635,7 +827635,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -834236,7 +834236,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -840837,7 +840837,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -847447,7 +847447,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -854074,7 +854074,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -860693,7 +860693,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -867312,7 +867312,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -873957,7 +873957,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -880603,7 +880603,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -887249,7 +887249,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -887321,7 +887321,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -894002,7 +894002,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -894076,7 +894076,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -902927,7 +902927,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -909717,7 +909717,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -916543,7 +916543,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -923423,7 +923423,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -930366,7 +930366,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -937326,7 +937326,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -944293,7 +944293,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -951260,7 +951260,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -958230,7 +958230,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -965209,7 +965209,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -972233,7 +972233,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -979327,7 +979327,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -986412,7 +986412,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -993508,7 +993508,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1000604,7 +1000604,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1007700,7 +1007700,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1016542,7 +1016542,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1023638,7 +1023638,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1032480,7 +1032480,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1039612,7 +1039612,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1046750,7 +1046750,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1053891,7 +1053891,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1061040,7 +1061040,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1069899,7 +1069899,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1077058,7 +1077058,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1084223,7 +1084223,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1091391,7 +1091391,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1098568,7 +1098568,7 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   },
   {
     "_schemaVersion": 22,
@@ -1105790,6 +1105790,6 @@
     "marketCap": null,
     "currentPER": null,
     "dataSource": "persistent latest.json + JPX + 庶民のIPO + yfinance",
-    "dataRetrievedAt": "2026-12-16T06:04:27"
+    "dataRetrievedAt": "2026-12-16T21:20:03"
   }
 ]
